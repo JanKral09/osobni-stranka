@@ -22,6 +22,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
@@ -126,7 +127,6 @@ main {
 
 section {
   padding: 2rem 0;
-  scroll-margin-top: 5rem;
 }
 
 .hero {
