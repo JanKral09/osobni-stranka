@@ -313,6 +313,17 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition: 0s;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
