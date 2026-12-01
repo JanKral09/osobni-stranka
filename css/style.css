@@ -234,12 +234,42 @@ footer {
 }
 
 @media (min-width: 40em) {
-}
+  :root {
+    --space: 1.5rem;
+  }
 
-@media (min-width: 60em) {
+  section {
+    padding: 3rem 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 @media (min-width: 80em) {
+  :root {
+    --max-width: 72rem;
+  }
+
+  body {
+    font-size: 1.125rem;
+  }
+}
+
+@media (min-width: 80em) {
+  :root {
+    --max-width: 72rem;
+  }
+
+  body {
+    font-size: 1.125rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
