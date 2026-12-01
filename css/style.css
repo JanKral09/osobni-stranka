@@ -292,6 +292,24 @@ footer {
 }
 
 @media (prefers-contrast: more) {
+  :root {
+    --text-muted: var(--text);
+    --border: var(--text);
+    --header-bg: var(--bg);
+    --shadow: none;
+  }
+
+  nav a {
+    text-decoration: underline;
+  }
+
+  .card {
+    border-width: 2px;
+  }
+
+  :focus-visible {
+    outline-width: 4px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
