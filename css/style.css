@@ -327,6 +327,13 @@ footer {
 }
 
 @media (prefers-reduced-transparency: reduce) {
+  :root {
+    --header-bg: var(--bg);
+  }
+
+  header {
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
